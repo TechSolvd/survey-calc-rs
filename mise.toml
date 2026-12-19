@@ -1,4 +1,5 @@
 [tools]
+"github:wasm-bindgen/wasm-pack" = "latest"
 node = "lts"
 pnpm = "latest"
 rust = "stable"
